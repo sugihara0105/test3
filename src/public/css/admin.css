@@ -1,0 +1,25 @@
+.admin-header {
+    width: 80%;
+    margin: 50px auto 20px auto;
+    padding: 20px 50px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.admin-header div {
+    font-size: 16px;
+    font-weight: 400;
+}
+.admin-header span {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.admin-body {
+    width: 80%;
+    margin: 0 auto 100px auto;
+    padding: 30px 50px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
